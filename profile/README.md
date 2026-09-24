@@ -20,7 +20,7 @@ Three repos, one pipeline:
 | [**FloCo**](https://github.com/CentroEstudiosTransporteUCA/FloCo) | The flow counter. Turns TraTrac's extracted trajectories into the entry/exit and turning-movement counts engineers currently have to produce by hand. |
 
 Active planning and task tracking for all three lives in our
-[Traffic Analysis Pipeline project board](https://github.com/orgs/CentroEstudiosTransporteUCA/projects).
+[Traffic Analysis Pipeline project board](https://github.com/orgs/CentroEstudiosTransporteUCA/projects/1).
 
 ## License
 
